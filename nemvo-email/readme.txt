@@ -2,9 +2,9 @@
 Contributors: fpoller
 Tags: email, gmail, google workspace, smtp, email log
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -153,6 +153,9 @@ Links to Google Cloud console, the Google Admin console and Gmail are only opene
 
 == Changelog ==
 
+= 1.0.5 =
+* Tested up to WordPress 7.2. No changes to the plugin itself.
+
 = 1.0.4 =
 * First release in the WordPress.org plugin directory. No changes to the plugin itself.
 
@@ -179,6 +182,9 @@ Links to Google Cloud console, the Google Admin console and Gmail are only opene
 * First release: sends all WordPress email through Google Workspace or Gmail with the Gmail API and OAuth, with a setup guide, a delivery log with statistics, SPF, DKIM and DMARC checks, import from WP Mail SMTP, Site Health checks and WP-CLI commands.
 
 == Upgrade Notice ==
+
+= 1.0.5 =
+Tested with WordPress 7.2; nothing changes for existing sites.
 
 = 1.0.4 =
 First release in the WordPress.org plugin directory; nothing changes for existing sites.

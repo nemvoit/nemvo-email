@@ -116,6 +116,10 @@ CI runs PHP 7.4–8.4 lint, WordPress Coding Standards (with PHPCompatibilityWP)
 
 ## Changelog
 
+### 1.0.5
+
+- `Tested up to: 7.2` (Plugin Check reports 7.1 as outdated since WordPress 7.2). No code changes.
+
 ### 1.0.4
 
 - First release on WordPress.org; the plugin code is unchanged. The release workflow's WordPress.org job now deploys the unpacked release zip instead of the `nemvo-email/` folder, so SVN gets exactly what the zip holds (without the dev-only `includes/class-seeder.php`).
