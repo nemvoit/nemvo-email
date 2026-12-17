@@ -58,7 +58,7 @@ class Admin {
 		$failed = current_user_can( $cap ) ? Log::failed_recently() : 0;
 		$bubble = $failed ? sprintf( ' <span class="awaiting-mod count-%1$d"><span class="pending-count" aria-hidden="true">%1$d</span><span class="screen-reader-text">%2$s</span></span>', $failed, esc_html( sprintf( /* translators: %d: number of messages */ _n( '%d failed email in the last 24 hours', '%d failed emails in the last 24 hours', $failed, 'nemvo-email' ), $failed ) ) ) : '';
 
-		self::$hooks[] = add_menu_page( __( 'Email', 'nemvo-email' ), __( 'Email', 'nemvo-email' ) . $bubble, $cap, self::SLUG, array( __CLASS__, 'render_overview' ), 'dashicons-email-alt', 81 );
+		self::$hooks[] = add_menu_page( __( 'Nemvo Email', 'nemvo-email' ), __( 'Nemvo Email', 'nemvo-email' ) . $bubble, $cap, self::SLUG, array( __CLASS__, 'render_overview' ), 'dashicons-email-alt', 81 );
 		// Overview first: a first submenu with another slug makes WordPress add a duplicate "Email" link.
 		self::$hooks[] = add_submenu_page( self::SLUG, __( 'Email overview', 'nemvo-email' ), __( 'Overview', 'nemvo-email' ), $cap, self::SLUG, array( __CLASS__, 'render_overview' ) );
 		self::$hooks[] = add_submenu_page( self::SLUG, __( 'Set up email', 'nemvo-email' ), __( 'Set up', 'nemvo-email' ), $cap, self::SLUG_SETUP, array( __CLASS__, 'render_setup' ), Settings::get( 'setup_done' ) ? null : 0 );

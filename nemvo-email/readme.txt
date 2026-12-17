@@ -4,7 +4,7 @@ Tags: email, gmail, google workspace, smtp, email log
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -62,7 +62,7 @@ Source code and issue tracker: [github.com/nemvoit/nemvo-email](https://github.c
 == Installation ==
 
 1. Install and activate the plugin. Until you connect an account, WordPress keeps sending email the way it did, and the log already shows what it sends.
-2. Open **Email › Set up** and follow the guide. You need a Google Workspace account (or a Gmail account) and access to Google Cloud. If WP Mail SMTP's Gmail mailer is set up, import it instead.
+2. Open **Nemvo Email › Set up** and follow the guide. You need a Google Workspace account (or a Gmail account) and access to Google Cloud. If WP Mail SMTP's Gmail mailer is set up, import it instead.
 3. Publish the DNS records the domain check suggests, if any.
 4. Deactivate any other email plugin (SMTP plugins included).
 
@@ -86,7 +86,7 @@ The connected account, or any of its "Send mail as" addresses, aliases or groups
 
 = What if Google stops accepting the connection? =
 
-When access is removed from the Google account, the password changes, or the app is still in "Testing", Google refuses the connection. Messages fail and are logged with the reason, every admin screen shows a notice, and Site Health reports it. Click "Connect again" under Email › Settings. A daily check usually notices it before a message fails.
+When access is removed from the Google account, the password changes, or the app is still in "Testing", Google refuses the connection. Messages fail and are logged with the reason, every admin screen shows a notice, and Site Health reports it. Click "Connect again" under Nemvo Email › Settings. A daily check usually notices it before a message fails.
 
 = I use WP Mail SMTP. How do I switch? =
 
@@ -153,6 +153,9 @@ Links to Google Cloud console, the Google Admin console and Gmail are only opene
 
 == Changelog ==
 
+= 1.0.6 =
+* The admin menu is called Nemvo Email (was Email); the submenus are unchanged. Texts that name a menu say Nemvo Email › ….
+
 = 1.0.5 =
 * Tested up to WordPress 7.2. No changes to the plugin itself.
 
@@ -182,6 +185,9 @@ Links to Google Cloud console, the Google Admin console and Gmail are only opene
 * First release: sends all WordPress email through Google Workspace or Gmail with the Gmail API and OAuth, with a setup guide, a delivery log with statistics, SPF, DKIM and DMARC checks, import from WP Mail SMTP, Site Health checks and WP-CLI commands.
 
 == Upgrade Notice ==
+
+= 1.0.6 =
+The admin menu is now called Nemvo Email. Nothing else changes.
 
 = 1.0.5 =
 Tested with WordPress 7.2; nothing changes for existing sites.

@@ -22,7 +22,7 @@ WordPress 6.2 or later, PHP 7.4 or later, and a Google Workspace or Gmail accoun
 
 ## Install
 
-Download `nemvo-email-x.y.z.zip` from [Releases](https://github.com/nemvoit/nemvo-email/releases) and upload it under **Plugins › Add New › Upload Plugin**. Then open **Email › Set up**. Until an account is connected, WordPress sends email as before, and the log already shows it.
+Download `nemvo-email-x.y.z.zip` from [Releases](https://github.com/nemvoit/nemvo-email/releases) and upload it under **Plugins › Add New › Upload Plugin**. Then open **Nemvo Email › Set up**. Until an account is connected, WordPress sends email as before, and the log already shows it.
 
 ## How it works
 
@@ -49,7 +49,7 @@ Log::insert()  ── sent / failed / paused, with the plugin that called wp_mai
 
 ## Configuration
 
-Everything is on **Email › Settings**. These can also come from wp-config.php constants or environment variables (with `_FILE` variants for Docker secrets):
+Everything is on **Nemvo Email › Settings**. These can also come from wp-config.php constants or environment variables (with `_FILE` variants for Docker secrets):
 
 | Variable | Purpose |
 |---|---|
@@ -115,6 +115,10 @@ The PHP tests use an empty log table of their own and fakes for Google and DNS t
 CI runs PHP 7.4–8.4 lint, WordPress Coding Standards (with PHPCompatibilityWP), the build and Plugin Check. See [PUBLISHING.md](PUBLISHING.md) for releases and WordPress.org.
 
 ## Changelog
+
+### 1.0.6
+
+- Top-level admin menu renamed to *Nemvo Email* (was *Email*); menu slug `nemvo-email` unchanged, the submenus are unchanged. Docs and texts that name a menu path use *Nemvo Email*.
 
 ### 1.0.5
 

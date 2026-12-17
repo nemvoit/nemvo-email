@@ -2,40 +2,41 @@
 # This file is distributed under the MIT.
 msgid ""
 msgstr ""
-"Project-Id-Version: Nemvo Email 1.0.5\n"
-"Report-Msgid-Bugs-To: https://github.com/nemvoit/nemvo-email/issues\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-22T09:50:29+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-17T01:57:34+00:00\n"
+"Project-Id-Version: Nemvo Email 1.0.6\n"
+"Report-Msgid-Bugs-To: https://github.com/nemvoit/nemvo-email/issues\n"
 "X-Domain: nemvo-email\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: nemvo-email.php
+#: nemvo-email.php:3
+#: includes/class-admin.php:61
 msgid "Nemvo Email"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: nemvo-email.php
+#: nemvo-email.php:4
 msgid "https://github.com/nemvoit/nemvo-email"
 msgstr ""
 
 #. Description of the plugin
-#: nemvo-email.php
+#: nemvo-email.php:5
 msgid "Sends all WordPress email through Google Workspace or Gmail with OAuth, instead of the web server. Guided setup, a delivery log with statistics, SPF, DKIM and DMARC checks, and import from WP Mail SMTP."
 msgstr ""
 
 #. Author of the plugin
-#: nemvo-email.php
+#: nemvo-email.php:9
 msgid "Nemvo"
 msgstr ""
 
 #. Author URI of the plugin
-#: nemvo-email.php
+#: nemvo-email.php:10
 msgid "https://nemvo.eu"
 msgstr ""
 
@@ -46,13 +47,6 @@ msgid "%d failed email in the last 24 hours"
 msgid_plural "%d failed emails in the last 24 hours"
 msgstr[0] ""
 msgstr[1] ""
-
-#: includes/class-admin.php:61
-#: includes/class-admin.php:200
-#: includes/class-health.php:269
-#: templates/header.php:30
-msgid "Email"
-msgstr ""
 
 #: includes/class-admin.php:63
 msgid "Email overview"
@@ -95,6 +89,12 @@ msgstr ""
 #: includes/class-admin.php:98
 #: templates/header.php:19
 msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:200
+#: includes/class-health.php:269
+#: templates/header.php:30
+msgid "Email"
 msgstr ""
 
 #: includes/class-admin.php:307
@@ -171,7 +171,6 @@ msgstr ""
 msgid "Enter a domain name, like example.com."
 msgstr ""
 
-#. translators: %s: list of imported settings
 #: includes/class-admin.php:562
 #, php-format
 msgid "Imported from WP Mail SMTP: %s."
@@ -249,7 +248,6 @@ msgstr ""
 msgid "The record points to %s, which serves it."
 msgstr ""
 
-#. translators: %s: SPF result like "fail"
 #: includes/class-dns.php:311
 #, php-format
 msgid "Checked from here, Google's mail servers get \"%s\"; the service may answer receivers differently."
@@ -359,7 +357,6 @@ msgstr ""
 msgid "Open %s in the Google Admin console (Apps › Google Workspace › Gmail › Authenticate email)."
 msgstr ""
 
-#. translators: %s: link to the Google Admin console
 #: includes/class-dns.php:580
 msgid "Authenticate email"
 msgstr ""
@@ -422,13 +419,11 @@ msgstr ""
 msgid "2048 bits is the current recommendation. In the Google Admin console, generate a new 2048-bit record, publish it, and click Start authentication again."
 msgstr ""
 
-#. translators: 1: domain, 2: selector, 3: key size
 #: includes/class-dns.php:646
 #, php-format
 msgid "DKIM key published for %1$s (selector \"%2$s\", %3$d-bit)"
 msgstr ""
 
-#. translators: 1: domain, 2: selector
 #: includes/class-dns.php:648
 #, php-format
 msgid "DKIM key published for %1$s (selector \"%2$s\")"
@@ -478,13 +473,11 @@ msgstr ""
 msgid "Reports go to %s."
 msgstr ""
 
-#. translators: %s: domain
 #: includes/class-dns.php:787
 #, php-format
 msgid "Email from %s fails DMARC"
 msgstr ""
 
-#. translators: 1: domain, 2: policy (quarantine or reject)
 #: includes/class-dns.php:789
 #, php-format
 msgid "DMARC tells receivers to %2$s email from %1$s"
@@ -524,13 +517,11 @@ msgstr ""
 msgid "There are no MX records, so replies to your messages bounce, and some receivers distrust senders that can't receive. Send from an address that receives email."
 msgstr ""
 
-#. translators: %s: domain
 #: includes/class-dns.php:873
 #, php-format
 msgid "Email to %s is received by Google"
 msgstr ""
 
-#. translators: 1: domain, 2: mail server
 #: includes/class-dns.php:875
 #, php-format
 msgid "Email to %1$s is received by %2$s"
@@ -595,7 +586,6 @@ msgstr ""
 msgid "Sending"
 msgstr ""
 
-#. translators: 1: list like "DKIM, DMARC", 2: domain
 #: includes/class-health.php:155
 #, php-format
 msgid "%1$s for %2$s needs attention"
@@ -603,7 +593,6 @@ msgid_plural "%1$s for %2$s need attention"
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: domain
 #: includes/class-health.php:157
 #, php-format
 msgid "SPF, DKIM and DMARC are in order for %s"
@@ -730,7 +719,6 @@ msgstr ""
 msgid "Test email from %s"
 msgstr ""
 
-#. translators: 1: provider name, 2: account
 #: includes/class-mailer.php:622
 #, php-format
 msgid "This message was sent by WordPress through %1$s, as %2$s."
@@ -832,7 +820,6 @@ msgstr ""
 msgid "Email from this website, such as order confirmations, password resets and replies to forms, is sent through Google Workspace (Google LLC). Google processes the messages, including your email address and their content, to deliver them."
 msgstr ""
 
-#. translators: %d: days
 #: includes/class-privacy.php:169
 #, php-format
 msgid "We keep a log of the email we send (recipient addresses, subject and delivery status) for %d day, to make sure email arrives."
@@ -927,7 +914,6 @@ msgstr ""
 msgid "more than 10 DNS lookups"
 msgstr ""
 
-#. translators: %s: Workspace domain
 #: includes/providers/class-google.php:66
 #: templates/providers/google.php:35
 msgid "Google Workspace"
@@ -1052,7 +1038,6 @@ msgstr ""
 msgid "Gmail's sending limit was reached: %s"
 msgstr ""
 
-#. translators: %s: Gmail's own message
 #: includes/providers/class-google.php:837
 msgid "too many messages."
 msgstr ""
@@ -1063,7 +1048,6 @@ msgstr ""
 msgid "Gmail refused the message (%1$d): %2$s"
 msgstr ""
 
-#. translators: 1: HTTP status, 2: Gmail's message
 #: includes/providers/class-google.php:842
 msgid "no reason given."
 msgstr ""
@@ -1193,7 +1177,6 @@ msgstr ""
 msgid "Save sender"
 msgstr ""
 
-#. translators: %s: provider
 #: templates/partials/status.php:33
 #, php-format
 msgid "Sending through %s"
@@ -1247,7 +1230,6 @@ msgstr ""
 msgid "Personal Gmail"
 msgstr ""
 
-#. translators: %s: Workspace domain
 #: templates/providers/google.php:35
 #, php-format
 msgid "Google Workspace (%s)"
@@ -1640,7 +1622,6 @@ msgstr ""
 msgid "Open the %s and click Enable."
 msgstr ""
 
-#. translators: %s: link
 #: templates/setup.php:184
 msgid "Gmail API"
 msgstr ""
@@ -1655,7 +1636,6 @@ msgstr ""
 msgid "Open %s and click Get started. Enter an app name (your organisation's name) and a support email, then choose the audience:"
 msgstr ""
 
-#. translators: %s: link
 #: templates/setup.php:191
 msgid "Google Auth Platform"
 msgstr ""
@@ -1682,7 +1662,6 @@ msgstr ""
 msgid "Open %s, click Create client, choose the application type \"Web application\" and name it \"WordPress\". Under \"Authorized redirect URIs\", click Add URI and paste exactly this address:"
 msgstr ""
 
-#. translators: %s: link
 #: templates/setup.php:203
 msgid "Clients"
 msgstr ""
@@ -1798,7 +1777,6 @@ msgstr ""
 msgid "Skip"
 msgstr ""
 
-#. translators: %s: domain
 #: templates/setup.php:326
 #, php-format
 msgid "Check the DNS of %s"
